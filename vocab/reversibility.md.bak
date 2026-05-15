@@ -1,0 +1,40 @@
+---
+title: Reversibility
+layout: default_title
+parent: Vocabulary
+permalink: /vocab/reversibility
+author: Anderson Fuller
+email: anderson.fuller@byu.edu
+---
+
+In the context of electrochemical methods, reversibility can refer to a number of things. Bard et al.[^1] specifies three different aspects of reversibility:
+* Chemical reversibility
+* Thermodynamic reversibility
+* Practical reversibility
+
+All three contribute to "electrochemical reversibility." **Unless otherwise noted, "reversibility" refers to <u>electrochemical reversibility</u>.**
+
+# Chemical Reversibility
+**Work in progress**
+
+# Thermodynamic Reversibility
+**Work in progress**
+
+# Practical Reversibility
+**Work in progress**
+
+# Electrochemical Reversibility
+**Work in progress**
+
+
+# Related Pages
+
+* [Cyclic voltammetry](/methods/cyclic-voltammetry)
+
+# Other Resources
+* [LibreTexts page on this topic](https://chem.libretexts.org/@go/page/61288)
+
+# References
+
+[^1]: 
+    A. J. Bard, L. S. Faulkner, and H. S. White, *Electrochemical Methods: Fundamentals and Applications*, 3rd ed. John Wiley & Sons, Ltd, 2022.
