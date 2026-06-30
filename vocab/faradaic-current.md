@@ -17,10 +17,10 @@ In an [electrochemical cell](/vocab/electrochemical-cell), the [current](/vocab/
 * nonfaradaic current
 
 # Faradaic Current
-Faradaic current is the **net** current going towards a redox reaction. In general, faradaic current is the current of interest in an electrochemical method. Any current that goes towards an electron-transfer process is faradaic.
+Faradaic current is the **net** current going towards a redox reaction. In general, faradaic current is the current of interest in an electrochemical method. Any current that goes towards electron transfer across the electrode-electrolyte interface is considered faradaic.
 
 # Nonfaradaic Current
-Nonfaradaic current is the "other" current in a cell. Any current that **does not** go towards an electron-transfer process is nonfaradaic. These include (but aren't limited to):
+Nonfaradaic current is the "other" current in a cell. Any current that **does not** go towards electron transfer across the electrode-electrolyte interface is considered nonfaradaic. These include (but aren't limited to):
 * [adsorption and desorption](/vocab/adsorption-desorption)
 * [nucleation](/vocab/nucleation)
 * [double-layer](/vocab/double-layer) charging and discharging

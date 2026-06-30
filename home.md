@@ -20,7 +20,7 @@ The Open Wiki of Electrochemical Methods (OWEM) is an open-access, open-source h
 Read the paper that was published alongside the first version of this site here (still awaiting publication).
 
 # Disclaimer
-**OWEM is not quite ready for public use. Many articles are not yet complete.**
+**OWEM is under active development. Many articles are not yet complete.**
 
 
 Edits to the wiki content should be made in its repository: [owem-wiki/owem-source](https://github.com/owem-wiki/owem-source). See the [Contribution Guide](supplementary/contributing) for details.

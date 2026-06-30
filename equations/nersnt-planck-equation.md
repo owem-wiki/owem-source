@@ -12,7 +12,7 @@ email: anderson.fuller@byu.edu
 >
 > \- [Wikipedia](https://en.wikipedia.org/wiki/Nernst%E2%80%93Planck_equation) (Licensed under the [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/))
 
-**Work in progrress**
+**Work in progress**
 
 Describes the total [flux](/vocab/flux) of a species as the result of three mass-transfer phenomena:
 * [diffusion](/vocab/diffusion),
